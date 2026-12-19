@@ -1,0 +1,10 @@
+# Editor, OS, local data
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+node_modules/
+.env
+.env.*
+*.log
